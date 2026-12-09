@@ -1,0 +1,5 @@
+node_modules
+dist
+.DS_Store
+*.tar.gz
+u-makoyo-del-the-one-sentence-debugging-rule-b76110ed-kit/
